@@ -1,0 +1,6 @@
+{
+  "name": "甜蜜日記 Sweet Diary",
+  "description": "韓系簡約質感手作蛋糕線上購物網站 — 每一口甜蜜，都是幸福的開始。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
